@@ -3,12 +3,12 @@ import plotly.express as px
 import json
 
 # Load CSV
-formuer = pd.read_csv("data-kusmD.csv")
+formuer = pd.read_csv("data\data-kusmD.csv")
 formuer["Kommune"] = formuer["Kommune"].str.strip()
 formuer = formuer[formuer["Kommune"] != "Hele landet"]
 
 # Load GeoJSON
-with open("kommuneinddeling.geojson", encoding="utf-8") as f:
+with open("data\kommuneinddeling.geojson", encoding="utf-8") as f:
     geojson = json.load(f)
 
 
